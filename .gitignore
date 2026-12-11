@@ -1,0 +1,18 @@
+
+# Generated SAS datasets
+*.sas7bdat
+*.sas7bcat
+*.xpt
+
+# SAS logs and temporary outputs
+*.log
+*.lst
+*.lck
+*.tmp
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+~*
+*.tmp
